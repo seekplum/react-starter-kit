@@ -1,0 +1,14 @@
+.root {
+    width: calc(100vw - 16px);
+    min-width: 1200px;
+    min-height: 300px;
+}
+
+/* stylelint-disable selector-pseudo-class-no-unknown */
+:global {
+    .forceWrap {
+        word-break: break-all;
+        word-wrap: break-word;
+        white-space: pre-wrap;
+    }
+}

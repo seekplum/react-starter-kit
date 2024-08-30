@@ -1,0 +1,116 @@
+.loginLayout {
+    height: calc(100vh - 16px);
+}
+
+@keyframes floating {
+    0% {
+        top: -2px;
+    }
+
+    35% {
+        top: 2px;
+    }
+
+    50% {
+        top: 2px;
+    }
+
+    85% {
+        top: -2px;
+    }
+
+    100% {
+        top: -2px;
+    }
+}
+
+.loginBody {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: #e6e7fc;
+
+    .loginContainer {
+        min-width: 432px;
+        height: 252px;
+        padding: 40px;
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px 0 #5b45f01a;
+
+        .input {
+            font-size: 16px;
+
+            /* stylelint-disable-next-line selector-no-vendor-prefix */
+            &::-webkit-input-placeholder {
+                font-size: 16px;
+            }
+        }
+
+        .verifyCodeHintRow {
+            width: 100%;
+            margin-top: 8px;
+            margin-bottom: 8px;
+
+            .errMsg {
+                flex: 1 1 252px;
+                align-self: flex-start;
+                height: 20px;
+                line-height: 20px;
+            }
+
+            .noCodeHelpText {
+                flex: 0 0 100px;
+                height: 20px;
+                font-size: 14px;
+                line-height: 20px;
+                color: #999;
+                text-align: right;
+            }
+        }
+
+        .sendMsgCode {
+            font-size: 14px;
+            line-height: 20px;
+            cursor: pointer;
+        }
+
+        .sendMsgCodeCoolDown {
+            font-size: 14px;
+            line-height: 20px;
+
+            &:hover {
+                text-decoration: unset;
+                cursor: default;
+            }
+
+            span {
+                &:hover {
+                    text-decoration: unset;
+                    cursor: default;
+                }
+            }
+        }
+
+        .loginBtn {
+            width: 100%;
+            height: 48px;
+            font-size: 16px;
+        }
+
+        .disabledLoginBtn {
+            width: 100%;
+            height: 48px;
+            font-size: 16px;
+            color: white;
+            cursor: not-allowed;
+            background-color: #d1c8ff;
+            border: 1px solid #d1c8ff;
+
+            &:hover {
+                background-color: #d1c8ff;
+                border: 1px solid #d1c8ff;
+            }
+        }
+    }
+}

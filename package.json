@@ -1,0 +1,83 @@
+{
+    "name": "react-starter-kit",
+    "version": "1.0.0",
+    "main": "index.js",
+    "license": "MIT",
+    "private": true,
+    "scripts": {
+        "start": "rspack serve -c ./rspack.config.js --mode=development",
+        "start:mock": "rspack serve -c ./rspack.config.js  --mode=development --env mock=1",
+        "build": "rspack build -c ./rspack.config.js --mode=production",
+        "build:test": "rspack build -c ./rspack.config.js --mode=production",
+        "lint": "yarn lint:es && yarn lint:imports && yarn lint:style",
+        "lint:es": "eslint -c .eslintrc.js --ext .ts,.tsx,js  ./src/**/*.{ts,tsx,js}",
+        "lint:imports": "format-imports --config .vscode/import-sorter.json ./src",
+        "lint:style": "stylelint --config .stylelintrc.json src/**/*.{css,less,scss}",
+        "format": "prettier --write ./src/**/*.{ts,tsx,json,js,css,less,scss,md}",
+        "clean": "rimraf -rf ./dist",
+        "prepare": "husky install"
+    },
+    "lint-staged": {
+        "*.{ts,tsx,js}": [
+            "eslint -c .eslintrc.js",
+            "format-imports --config .vscode/import-sorter.json"
+        ],
+        "*.{css,less,scss}": [
+            "stylelint --config .stylelintrc.json"
+        ],
+        "*.{ts,tsx,json,js,css,less,scss,md}": [
+            "prettier --write"
+        ]
+    },
+    "devDependencies": {
+        "@ant-design/colors": "7.1.0",
+        "@ant-design/icons": "5.4.0",
+        "@rspack/cli": "^0.5.4",
+        "@rspack/core": "^0.5.4",
+        "@types/node": "^20.11.19",
+        "@types/react": "^18.2.57",
+        "@types/react-dom": "^18.2.19",
+        "@types/react-router": "^5.1.20",
+        "@types/react-router-dom": "^5.1.6",
+        "@types/urijs": "^1.19.25",
+        "@typescript-eslint/eslint-plugin": "^7.0.2",
+        "@typescript-eslint/parser": "^7.0.2",
+        "@yutengjing/eslint-config-react": "0.0.8",
+        "@yutengjing/prettier-config": "0.0.1",
+        "css-loader": "^6.8.1",
+        "eslint": "^8.56.0",
+        "eslint-plugin-unicorn": "^55.0.0",
+        "eslint-plugin-react": "^7.34.1",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "file-loader": "^6.2.0",
+        "format-imports": "^4.0.4",
+        "html-webpack-plugin": "^5.5.3",
+        "husky": "8.0.2",
+        "mini-css-extract-plugin": "^2.7.6",
+        "rimraf": "^6.0.1",
+        "sass": "^1.77.8",
+        "sass-loader": "^13.3.2",
+        "stylelint": "^16.8.2",
+        "stylelint-config-prettier-scss": "^1.0.0",
+        "stylelint-config-recess-order": "^5.1.0",
+        "stylelint-config-standard-scss": "^13.1.0",
+        "terser-webpack-plugin": "^5.0.3",
+        "ts-loader": "^9.4.3",
+        "ts-node": "^10.9.2",
+        "tslib": "^2.7.0",
+        "typescript": "^5.1.3",
+        "typescript-plugin-css-modules": "^5.0.1"
+    },
+    "dependencies": {
+        "antd": "5.20.0",
+        "axios": "^1.4.0",
+        "axios-mock-adapter": "^1.19.0",
+        "classnames": "^2.2.6",
+        "mobx": "^6.0.4",
+        "mobx-react-lite": "^3.1.6",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-router": "^5.2.0",
+        "react-router-dom": "^5.2.0"
+    }
+}

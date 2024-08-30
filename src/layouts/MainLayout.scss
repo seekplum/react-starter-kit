@@ -1,0 +1,22 @@
+.content {
+    height: calc(100vh - 65px);
+    padding-top: 1px;
+    overflow: visible;
+    background: #f3f6fa;
+
+    .contentWrapper {
+        position: relative;
+        flex-grow: 1;
+        flex-shrink: 1;
+        align-items: flex-start;
+        width: 0;
+        height: 100%;
+        overflow: auto;
+    }
+
+    @media (min-width: 1200px) {
+        .contentWrapper {
+            align-items: center;
+        }
+    }
+}
