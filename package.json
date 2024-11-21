@@ -46,9 +46,9 @@
         "@yutengjing/prettier-config": "0.0.1",
         "css-loader": "^6.8.1",
         "eslint": "^8.56.0",
-        "eslint-plugin-unicorn": "^55.0.0",
         "eslint-plugin-react": "^7.34.1",
         "eslint-plugin-react-hooks": "^4.6.0",
+        "eslint-plugin-unicorn": "^55.0.0",
         "file-loader": "^6.2.0",
         "format-imports": "^4.0.4",
         "html-webpack-plugin": "^5.5.3",
@@ -78,6 +78,7 @@
         "react": "^18.2.0",
         "react-dom": "^18.2.0",
         "react-router": "^5.2.0",
-        "react-router-dom": "^5.2.0"
+        "react-router-dom": "^5.2.0",
+        "react-to-print": "^3.0.2"
     }
 }
